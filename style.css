@@ -1,0 +1,120 @@
+/* Variables de color para fácil edición */
+:root {
+    --color-principal: #FF4500; /* Naranja rojizo */
+    --color-secundario: #4682B4; /* Azul acero */
+    --color-fondo: #f4f4f9;
+    --color-texto: #333;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.seccion-titulo {
+    text-align: center;
+    color: var(--color-secundario);
+    border-bottom: 2px solid var(--color-principal);
+    padding-bottom: 10px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+/* Contenedor de las promociones (Grid) */
+#promociones-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.promocion-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 5px solid var(--color-principal);
+}
+
+.promocion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.promocion-card h3 {
+    color: var(--color-principal);
+    margin-top: 0;
+    font-size: 1.4em;
+}
+
+.promocion-card .tipo {
+    font-weight: bold;
+    color: var(--color-secundario);
+    margin: 5px 0;
+}
+
+.promocion-card .vigencia {
+    font-style: italic;
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.btn-oferta {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: var(--color-secundario);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-oferta:hover {
+    background-color: #386794; /* Tono más oscuro */
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* Media Query para pantallas pequeñas */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+    main {
+        padding: 10px;
+    }
+}
